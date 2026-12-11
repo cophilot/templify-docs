@@ -25,18 +25,23 @@
 
 @keyframes logo-pulse {
     0% {
+        -webkit-filter: drop-shadow(0 0 2em #007500) brightness(0.01);
         filter: drop-shadow(0 0 2em #007500) brightness(0.01);
     }
     20% {
+        -webkit-filter: drop-shadow(0 0 2em #007500) brightness(0.5);
         filter: drop-shadow(0 0 2em #007500) brightness(0.5);
     }
     50% {
+        -webkit-filter: drop-shadow(0 0 2em #007500) brightness(0.99);
         filter: drop-shadow(0 0 2em #007500) brightness(0.99);
     }
     80% {
+        -webkit-filter: drop-shadow(0 0 2em #007500) brightness(0.5);
         filter: drop-shadow(0 0 2em #007500) brightness(0.5);
     }
     100% {
+        -webkit-filter: drop-shadow(0 0 2em #007500) brightness(0.01);
         filter: drop-shadow(0 0 2em #007500) brightness(0.01);
     }
 }
